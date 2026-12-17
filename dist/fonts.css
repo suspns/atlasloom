@@ -1,0 +1,10 @@
+@font-face{font-family:inter;src:url(./fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:montserrat;src:url(./fonts/montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:bebas-neue;src:url(./fonts/bebas-neue.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:playfair-display;src:url(./fonts/playfair-display.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:space-mono;src:url(./fonts/space-mono.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:cormorant-garamond;src:url(./fonts/cormorant-garamond.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:dancing-script;src:url(./fonts/dancing-script.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:oswald;src:url(./fonts/oswald.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:lora;src:url(./fonts/lora.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:raleway;src:url(./fonts/raleway.woff2) format("woff2");font-weight:400;font-display:swap}

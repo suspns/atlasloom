@@ -1,0 +1,62 @@
+Bundled license information:
+
+lucide/dist/esm/defaultAttributes.js:
+lucide/dist/esm/icons/blend.js:
+lucide/dist/esm/icons/bookmark.js:
+lucide/dist/esm/icons/check-check.js:
+lucide/dist/esm/icons/check.js:
+lucide/dist/esm/icons/chevron-down.js:
+lucide/dist/esm/icons/circle-help.js:
+lucide/dist/esm/icons/clapperboard.js:
+lucide/dist/esm/icons/compass.js:
+lucide/dist/esm/icons/copy.js:
+lucide/dist/esm/icons/dot.js:
+lucide/dist/esm/icons/download.js:
+lucide/dist/esm/icons/file-plus.js:
+lucide/dist/esm/icons/film.js:
+lucide/dist/esm/icons/folder-open.js:
+lucide/dist/esm/icons/heart.js:
+lucide/dist/esm/icons/house.js:
+lucide/dist/esm/icons/image.js:
+lucide/dist/esm/icons/layers.js:
+lucide/dist/esm/icons/layout-template.js:
+lucide/dist/esm/icons/locate-fixed.js:
+lucide/dist/esm/icons/map-pin-plus.js:
+lucide/dist/esm/icons/map-pin.js:
+lucide/dist/esm/icons/map-pinned.js:
+lucide/dist/esm/icons/map.js:
+lucide/dist/esm/icons/maximize.js:
+lucide/dist/esm/icons/minimize.js:
+lucide/dist/esm/icons/minus.js:
+lucide/dist/esm/icons/navigation.js:
+lucide/dist/esm/icons/palette.js:
+lucide/dist/esm/icons/panels-top-left.js:
+lucide/dist/esm/icons/pause.js:
+lucide/dist/esm/icons/pencil.js:
+lucide/dist/esm/icons/plane.js:
+lucide/dist/esm/icons/play.js:
+lucide/dist/esm/icons/plus.js:
+lucide/dist/esm/icons/redo-2.js:
+lucide/dist/esm/icons/refresh-ccw.js:
+lucide/dist/esm/icons/rotate-cw.js:
+lucide/dist/esm/icons/route.js:
+lucide/dist/esm/icons/save.js:
+lucide/dist/esm/icons/scan.js:
+lucide/dist/esm/icons/search.js:
+lucide/dist/esm/icons/shapes.js:
+lucide/dist/esm/icons/share-2.js:
+lucide/dist/esm/icons/shuffle.js:
+lucide/dist/esm/icons/sliders-horizontal.js:
+lucide/dist/esm/icons/star.js:
+lucide/dist/esm/icons/trash-2.js:
+lucide/dist/esm/icons/type.js:
+lucide/dist/esm/icons/undo-2.js:
+lucide/dist/esm/icons/upload.js:
+lucide/dist/esm/icons/x.js:
+lucide/dist/esm/lucide.js:
+  /**
+   * @license lucide v0.468.0 - ISC
+   *
+   * This source code is licensed under the ISC license.
+   * See the LICENSE file in the root directory of this source tree.
+   */
